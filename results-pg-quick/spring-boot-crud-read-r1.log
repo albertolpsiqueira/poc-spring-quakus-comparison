@@ -1,0 +1,219 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: perf.js
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 70 max VUs, 1m5s max duration (incl. graceful stop):
+              * warmup: 20 looping VUs for 10s (gracefulStop: 30s)
+              * measure: 50 looping VUs for 20s (startTime: 15s, gracefulStop: 30s)
+
+
+Run       [ 100% ] setup()
+warmup    [   0% ]
+measure   [   0% ]
+
+Run       [ 100% ] setup()
+warmup    [   0% ]
+measure   [   0% ]
+
+Run       [ 100% ] setup()
+warmup    [   0% ]
+measure   [   0% ]
+
+running (0m04.0s), 20/70 VUs, 0 complete and 0 interrupted iterations
+warmup    [   0% ] 20 VUs   00.0s/10s
+measure • [   0% ] waiting  15.0s
+
+running (0m05.0s), 20/70 VUs, 772 complete and 0 interrupted iterations
+warmup    [  10% ] 20 VUs   01.0s/10s
+measure • [   0% ] waiting  14.0s
+
+running (0m06.0s), 20/70 VUs, 1438 complete and 0 interrupted iterations
+warmup    [  20% ] 20 VUs   02.0s/10s
+measure • [   0% ] waiting  13.0s
+
+running (0m07.0s), 20/70 VUs, 2154 complete and 0 interrupted iterations
+warmup    [  30% ] 20 VUs   03.0s/10s
+measure • [   0% ] waiting  12.0s
+
+running (0m08.0s), 20/70 VUs, 3068 complete and 0 interrupted iterations
+warmup    [  40% ] 20 VUs   04.0s/10s
+measure • [   0% ] waiting  11.0s
+
+running (0m09.0s), 20/70 VUs, 4241 complete and 0 interrupted iterations
+warmup    [  50% ] 20 VUs   05.0s/10s
+measure • [   0% ] waiting  10.0s
+
+running (0m10.0s), 20/70 VUs, 5476 complete and 0 interrupted iterations
+warmup    [  60% ] 20 VUs   06.0s/10s
+measure • [   0% ] waiting  09.0s
+
+running (0m11.0s), 20/70 VUs, 6739 complete and 0 interrupted iterations
+warmup    [  70% ] 20 VUs   07.0s/10s
+measure • [   0% ] waiting  08.0s
+
+running (0m12.0s), 20/70 VUs, 8009 complete and 0 interrupted iterations
+warmup    [  80% ] 20 VUs   08.0s/10s
+measure • [   0% ] waiting  07.0s
+
+running (0m13.0s), 20/70 VUs, 9462 complete and 0 interrupted iterations
+warmup    [  90% ] 20 VUs   09.0s/10s
+measure • [   0% ] waiting  06.0s
+
+running (0m14.0s), 20/70 VUs, 10787 complete and 0 interrupted iterations
+warmup  ↓ [ 100% ] 20 VUs   10s
+measure • [   0% ] waiting  05.0s
+
+running (0m15.0s), 00/70 VUs, 10807 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs   10s
+measure • [   0% ] waiting  04.0s
+
+running (0m16.0s), 00/70 VUs, 10807 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs   10s
+measure • [   0% ] waiting  03.0s
+
+running (0m17.0s), 00/70 VUs, 10807 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs   10s
+measure • [   0% ] waiting  02.0s
+
+running (0m18.0s), 00/70 VUs, 10807 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs   10s
+measure • [   0% ] waiting  01.0s
+
+running (0m19.0s), 50/70 VUs, 10807 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [   0% ] 50 VUs  00.0s/20s
+
+running (0m20.0s), 50/70 VUs, 12918 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [   5% ] 50 VUs  01.0s/20s
+
+running (0m21.0s), 50/70 VUs, 14366 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  10% ] 50 VUs  02.0s/20s
+
+running (0m22.0s), 50/70 VUs, 15855 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  15% ] 50 VUs  03.0s/20s
+
+running (0m23.0s), 50/70 VUs, 17387 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  20% ] 50 VUs  04.0s/20s
+
+running (0m24.0s), 50/70 VUs, 19014 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  25% ] 50 VUs  05.0s/20s
+
+running (0m25.0s), 50/70 VUs, 20569 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  30% ] 50 VUs  06.0s/20s
+
+running (0m26.0s), 50/70 VUs, 22176 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  35% ] 50 VUs  07.0s/20s
+
+running (0m27.0s), 50/70 VUs, 23773 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  40% ] 50 VUs  08.0s/20s
+
+running (0m28.0s), 50/70 VUs, 25416 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  45% ] 50 VUs  09.0s/20s
+
+running (0m29.0s), 50/70 VUs, 27032 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  50% ] 50 VUs  10.0s/20s
+
+running (0m30.0s), 50/70 VUs, 28716 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  55% ] 50 VUs  11.0s/20s
+
+running (0m31.0s), 50/70 VUs, 30400 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  60% ] 50 VUs  12.0s/20s
+
+running (0m32.0s), 50/70 VUs, 32116 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  65% ] 50 VUs  13.0s/20s
+
+running (0m33.0s), 50/70 VUs, 33897 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  70% ] 50 VUs  14.0s/20s
+
+running (0m34.0s), 50/70 VUs, 35693 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  75% ] 50 VUs  15.0s/20s
+
+running (0m35.0s), 50/70 VUs, 37418 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  80% ] 50 VUs  16.0s/20s
+
+running (0m36.0s), 50/70 VUs, 39217 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  85% ] 50 VUs  17.0s/20s
+
+running (0m37.0s), 50/70 VUs, 40962 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  90% ] 50 VUs  18.0s/20s
+
+running (0m38.0s), 50/70 VUs, 42748 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure   [  95% ] 50 VUs  19.0s/20s
+
+running (0m39.0s), 50/70 VUs, 44609 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure ↓ [ 100% ] 50 VUs  20s
+
+
+  █ THRESHOLDS 
+
+    http_req_duration{phase:measure}
+    ✓ 'p(95)<5000' p(95)=78.86ms
+
+    http_req_failed{phase:measure}
+    ✓ 'rate<0.01' rate=0.00%
+
+    http_reqs{phase:measure}
+    ✓ 'count>0' count=33852
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 44659   1143.544061/s
+    checks_succeeded...: 100.00% 44659 out of 44659
+    checks_failed......: 0.00%   0 out of 44659
+
+    ✓ status 200
+
+    HTTP
+    http_req_duration..............: avg=26.17ms med=11.16ms p(90)=73.79ms p(95)=77.89ms p(99)=86.2ms  max=254.76ms
+      { expected_response:true }...: avg=26.17ms med=11.16ms p(90)=73.79ms p(95)=77.89ms p(99)=86.2ms  max=254.76ms
+      { phase:measure }............: avg=29.32ms med=13.07ms p(90)=74.81ms p(95)=78.86ms p(99)=87.4ms  max=113.86ms
+    http_req_failed................: 0.00%  0 out of 45659
+      { phase:measure }............: 0.00%  0 out of 33852
+    http_reqs......................: 45659  1169.150189/s
+      { phase:measure }............: 33852  866.818638/s
+
+    EXECUTION
+    iteration_duration.............: avg=26.92ms med=11.66ms p(90)=74.22ms p(95)=78.3ms  p(99)=86.75ms max=119.41ms
+    iterations.....................: 44659  1143.544061/s
+    vus............................: 50     min=0          max=50
+    vus_max........................: 70     min=70         max=70
+
+    NETWORK
+    data_received..................: 8.0 MB 206 kB/s
+    data_sent......................: 3.7 MB 95 kB/s
+
+
+
+
+running (0m39.1s), 00/70 VUs, 44659 complete and 0 interrupted iterations
+warmup  ✓ [ 100% ] 20 VUs  10s
+measure ✓ [ 100% ] 50 VUs  20s

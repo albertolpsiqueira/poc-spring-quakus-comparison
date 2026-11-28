@@ -3,15 +3,17 @@ import { check } from 'k6';
 
 const BASE = __ENV.BASE_URL || 'http://localhost:8080';
 const TEST = __ENV.TEST || 'read';   // read | write | list
+const WARMUP_S = parseInt(__ENV.WARMUP_S || '60');    // duracao do warm-up (s)
+const MEASURE_S = parseInt(__ENV.MEASURE_S || '120'); // duracao da medicao (s)
 const SEED = 1000;
 const headers = { headers: { 'Content-Type': 'application/json' } };
 
 export const options = {
   scenarios: {
-    warmup:  { executor: 'constant-vus', vus: 20, duration: '60s',
+    warmup:  { executor: 'constant-vus', vus: 20, duration: `${WARMUP_S}s`,
                tags: { phase: 'warmup' } },
-    measure: { executor: 'constant-vus', vus: 50, duration: '120s',
-               startTime: '65s', tags: { phase: 'measure' } },
+    measure: { executor: 'constant-vus', vus: 50, duration: `${MEASURE_S}s`,
+               startTime: `${WARMUP_S + 5}s`, tags: { phase: 'measure' } },
   },
   thresholds: {
     'http_req_duration{phase:measure}': ['p(95)<5000'],
@@ -26,6 +28,9 @@ export function setup() {
   for (let i = 0; i < n; i++) {
     const r = http.post(`${BASE}/users`,
       JSON.stringify({ name: `seed${i}`, email: `seed${i}@x.com` }), headers);
+    if (r.status !== 201) {
+      throw new Error(`Seed falhou: status=${r.status} erro=${r.error} url=${BASE}`);
+    }
     ids.push(r.json('id'));
   }
   return { ids };
