@@ -3,7 +3,7 @@
 # Resultado em results-native/summary.csv
 # Uso: ROUNDS=1 ./run-native.sh
 
-APPS=("quarkus-crud-native:8083")
+APPS=("quarkus-native-crud:8084")
 TESTS=("read" "write" "list")
 ROUNDS=${ROUNDS:-3}
 HOST=127.0.0.1
@@ -11,7 +11,7 @@ HOST=127.0.0.1
 mkdir -p results-native
 echo "app,round,test,startup_ms,mem_start,mem_end,req_per_s,avg_ms,p95_ms,p99_ms,fail_rate" > results-native/summary.csv
 
-docker rm -f quarkus-crud-native >/dev/null 2>&1
+docker rm -f quarkus-native-crud >/dev/null 2>&1
 
 for round in $(seq 1 $ROUNDS); do
   for entry in "${APPS[@]}"; do
